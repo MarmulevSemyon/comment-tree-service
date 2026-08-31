@@ -3,7 +3,7 @@ package repository
 import (
 	"context"
 
-	"commentTree/internal/model"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/model"
 )
 
 // CommentRepository описывает работу с хранилищем комментариев.

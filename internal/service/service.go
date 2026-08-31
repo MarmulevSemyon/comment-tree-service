@@ -6,9 +6,9 @@ import (
 	"errors"
 	"strings"
 
-	"commentTree/internal/dto"
-	"commentTree/internal/model"
-	"commentTree/internal/repository"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/dto"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/model"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/repository"
 )
 
 const maxChildrenLimit = 1000

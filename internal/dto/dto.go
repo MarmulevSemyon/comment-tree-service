@@ -1,6 +1,6 @@
 package dto
 
-import "commentTree/internal/model"
+import "github.com/MarmulevSemyon/comment-tree-service/internal/model"
 
 // CreateCommentRequest запрос на создание комментария.
 type CreateCommentRequest struct {

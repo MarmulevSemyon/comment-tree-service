@@ -1,4 +1,4 @@
-module commentTree
+module github.com/MarmulevSemyon/comment-tree-service
 
 go 1.25.7
 

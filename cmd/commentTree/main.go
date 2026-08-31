@@ -8,11 +8,11 @@ import (
 
 	_ "github.com/lib/pq"
 
-	"commentTree/internal/config"
-	"commentTree/internal/handler"
-	"commentTree/internal/repository"
-	"commentTree/internal/service"
-	"commentTree/internal/transport"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/config"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/handler"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/repository"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/service"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/transport"
 )
 
 func main() {
@@ -27,12 +27,16 @@ func main() {
 	}
 	defer db.Close()
 
+	var pingErr error
 	for i := 0; i < 10; i++ {
-		if err := db.Ping(); err == nil {
+		if pingErr = db.Ping(); err == nil {
 			break
 		}
 		log.Println("waiting for database...")
 		time.Sleep(2 * time.Second)
+	}
+	if pingErr != nil {
+		log.Fatalf("postgres is unavailable: %v", pingErr)
 	}
 
 	repo := repository.NewPostgres(db)

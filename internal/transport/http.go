@@ -3,7 +3,7 @@ package transport
 import (
 	"net/http"
 
-	"commentTree/internal/handler"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/handler"
 )
 
 // NewHTTPHandler регистрирует HTTP-маршруты приложения.

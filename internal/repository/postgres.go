@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"commentTree/internal/model"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/model"
 )
 
 // PostgresRepository реализует работу с комментариями в PostgreSQL.

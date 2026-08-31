@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"commentTree/internal/dto"
-	"commentTree/internal/model"
-	"commentTree/internal/service"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/dto"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/model"
+	"github.com/MarmulevSemyon/comment-tree-service/internal/service"
 )
 
 // Handler обрабатывает HTTP-запросы комментариев.
